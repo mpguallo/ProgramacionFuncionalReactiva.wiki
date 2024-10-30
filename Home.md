@@ -16,7 +16,7 @@ Una función sin nombre es una función que se define sin un identificador expl�
 **3. Sintaxis de una Función Sin Nombre en Scala**
 -La estructura básica de una función anónima en Scala es la siguiente:
  
-                                                              |  (valores) => expresión |
+                                                        |  (valores) => expresión |
 
 • valores: Los parámetros que la función recibe. Estos deben estar tipados explícitamente si no se pueden inferir automáticamente.
 
@@ -95,7 +95,6 @@ El método reduce es una función poderosa para realizar operaciones de reducci�
      println(sumaTotal)  // Salida: 15
 
 **6. Comparación entre Funciones con Nombre y Funciones Sin Nombre en Scala**
-
 
 **7. Conversión de función con nombre a función sin nombre**
 
