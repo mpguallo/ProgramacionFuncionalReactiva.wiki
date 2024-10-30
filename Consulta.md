@@ -96,6 +96,8 @@ El método reduce es una función poderosa para realizar operaciones de reducci�
 
 **6. Comparación entre Funciones con Nombre y Funciones Sin Nombre en Scala**
 
+![](https://github.com/mpguallo/ProgramacionFuncionalReactiva/blob/fac93c098762f88a7ac468dccde1903b1de3b07c/Captura%20de%20pantalla%202024-10-30%20134231.png)
+
 **7. Conversión de función con nombre a función sin nombre**
 
 * Función con nombre
