@@ -4,7 +4,7 @@
 🔴 **Curso**: Tercer Ciclo  
 🔴 **Fecha**: 29/10/2024
 
-                                                               Funciones Sin Nombre en Scala
+                                                       Funciones Sin Nombre en Scala
 **1. Introducción**
 
 En la programación funcional, un enfoque que busca escribir código sin efectos secundarios y donde las funciones son valores de primera clase, las funciones sin nombre, también conocidas como funciones anónimas o lambdas, juegan un papel fundamental. En Scala, un lenguaje de programación que combina paradigmas funcionales y orientados a objetos, estas funciones permiten escribir código conciso y expresivo. Las funciones sin nombre se utilizan ampliamente en operaciones con colecciones y en escenarios donde las funciones se usan como argumentos, haciendo que el código sea más fácil de leer y mantener.
@@ -16,7 +16,7 @@ Una función sin nombre es una función que se define sin un identificador expl�
 **3. Sintaxis de una Función Sin Nombre en Scala**
 -La estructura básica de una función anónima en Scala es la siguiente:
  
-                                                        |  (valores) => expresión |
+                                                     |  (valores) => expresión |
 
 • valores: Los parámetros que la función recibe. Estos deben estar tipados explícitamente si no se pueden inferir automáticamente.
 
