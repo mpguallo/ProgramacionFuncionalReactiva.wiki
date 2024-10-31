@@ -138,11 +138,11 @@ El método reduce es una función poderosa para realizar operaciones de reducci�
 
       println(mayusculas)  // Salida: List("SCALA", "ES", "GENIAL"
 
-9. Conclusión
+**9. Conclusión**
 
 Las funciones en Scala, ya sean con nombre o sin nombre, son esenciales para la flexibilidad y expresividad del lenguaje. Las Funciones con Nombre son reutilizables y legibles, ideales para operaciones complejas y múltiples contextos, facilitando así el mantenimiento del código. Por otro lado, las Funciones Sin Nombre (lambdas) permiten implementaciones rápidas y concisas, siendo especialmente útiles en operaciones sobre colecciones y funciones de orden superior como map, filter y reduce. Ambas tipos de funciones complementan las necesidades del programador y su elección dependerá del contexto y los requisitos específicos, contribuyendo a un código más eficiente y modular.
 
-10. Citas Bibliográficas
+**10. Citas Bibliográficas**
 
 * Funciones anónimas. (s. f.). https://campusempresa.com/mod/scala/02-05-anonymous-functions
 
