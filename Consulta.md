@@ -28,9 +28,9 @@ Una función sin nombre es una función que se define sin un identificador expl�
 
   Definamos una función anónima que multiplica un número entero por 2:
 
-  val multiplicarPorDos = (x: Int) => x * 2
+       val multiplicarPorDos = (x: Int) => x * 2
 
-  println(multiplicarPorDos(4)) // Imprime: 8
+       println(multiplicarPorDos(4)) // Imprime: 8
 
   En este ejemplo, (x: Int) => x * 2 es una función anónima que recibe un parámetro x y devuelve el resultado de x * 2.
 
